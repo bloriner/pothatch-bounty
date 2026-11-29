@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/robots.txt", "destination": "/api/catchall?path=robots" },
+    { "source": "/api/:path*", "destination": "/api/catchall?path=:path*" }
+  ]
+}

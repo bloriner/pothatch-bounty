@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ES2022"],"strict":true,"skipLibCheck":true,"esModuleInterop":true,"module":"ESNext","moduleResolution":"Bundler","isolatedModules":true,"noEmit":true,"types":["node"]},"include":["api","src/server","src/shared"]}
